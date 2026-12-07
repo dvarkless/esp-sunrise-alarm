@@ -13,7 +13,7 @@
 ```text
 esp-sunrise-alarm/
 ├── .gitignore              // шаблон для C/C++ артефактов сборки (не Arduino-специфичный)
-├── LICENSE                 // MIT, Copyright (c) 2026 Amir Suleymanov
+├── LICENSE                 // MIT, Copyright (c) 2026 dvarkless
 ├── README.md               // публичное описание (русский, основной): сборка, прошивка, веб-интерфейс
 ├── README.en.md            // то же на английском (перевод)
 ├── PROJECT.md              // этот файл

@@ -331,4 +331,4 @@ esp-sunrise-alarm/
 
 ## Лицензия
 
-MIT © 2026 Amir Suleymanov. См. [LICENSE](LICENSE). Входящие в комплект зависимости GyverLibs тоже под MIT, в своих репозиториях.
+MIT © 2026 dvarkless. См. [LICENSE](LICENSE). Входящие в комплект зависимости GyverLibs тоже под MIT, в своих репозиториях.
